@@ -1,16 +1,19 @@
-## Hi there 👋
+# Olá, eu sou o Alex! 👋
 
-<!--
-**dev-alexf/dev-alexf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Sistemas de Informação no Uni-FACEF** e entusiasta do desenvolvimento de software focado em soluções Full Stack e Banco de Dados.
 
-Here are some ideas to get you started:
+### 🛠️ No que estou trabalhando:
+- 🔭 Atualmente estudando **Python** para análise de dados e automação.
+- 🎓 Focado em Engenharia de Software e Banco de Dados no Uni-FACEF.
+- 🌱 Aprimorando habilidades em Clean Code e Arquitetura de Sistemas.
+- 💻 Desenvolvendo projetos com **C#, SQL, CSS e JavaScript**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Tecnologias e Ferramentas:
+- **Linguagens:** C#, JavaScript, SQL, HTML5, CSS3
+- **Frameworks:** React, Node.js/Express
+- **Ferramentas:** VS Code, Visual Studio, SQL Server Management Studio, Report Builder, Postman
+- **Colaboração (Home Office):** Discord, Microsoft Teams, Git/GitHub
+ 
+### 📫 Como me encontrar:
+- [LinkedIn](https://www.linkedin.com/in/alex-silveira-49699a300/)
+- [E-mail](mailto:alexfilho2205@gmail.com)
